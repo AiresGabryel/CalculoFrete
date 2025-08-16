@@ -1,0 +1,14 @@
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\bin\Debug\net9.0\CalculoFrete.exe
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\bin\Debug\net9.0\CalculoFrete.deps.json
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\bin\Debug\net9.0\CalculoFrete.runtimeconfig.json
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\bin\Debug\net9.0\CalculoFrete.dll
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\bin\Debug\net9.0\CalculoFrete.pdb
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\CalculoFrete.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\CalculoFrete.AssemblyInfoInputs.cache
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\CalculoFrete.AssemblyInfo.cs
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\CalculoFrete.csproj.CoreCompileInputs.cache
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\CalculoFrete.dll
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\refint\CalculoFrete.dll
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\CalculoFrete.pdb
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\CalculoFrete.genruntimeconfig.cache
+C:\Users\Gabry\Projects\Dio\DotNet\CalculoFrete\obj\Debug\net9.0\ref\CalculoFrete.dll
